@@ -1,0 +1,6 @@
+{
+  "name": "Scam X-Ray",
+  "description": "Drop in a suspicious message or screenshot and see exactly how the scam works, with every manipulation tactic boxed on the image itself.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
